@@ -123,6 +123,11 @@ nav a:hover,nav a:focus-visible{color:var(--wood)}
 .dist{list-style:none;padding:0;margin:16px 0 0}
 .dist li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
 .dist b{white-space:nowrap}
+.nav-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.nb{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:700;text-decoration:none}
+.waze{background:#33ccff;color:#06283d}
+.gm{background:var(--green);color:#fff}
+.nb:hover,.nb:focus-visible{filter:brightness(1.08);outline:3px solid var(--wood);outline-offset:2px}
 </style>
 <section class="band" id="asukoht" style="padding-top:0"><div class="wrap two">
 <div class="map"><svg id="mapsvg" role="img" aria-label="Eesti kaart, millel on märgitud Aarna küla asukoht Põlvamaal"></svg></div>
@@ -135,6 +140,10 @@ nav a:hover,nav a:focus-visible{color:var(--wood)}
 <li><span>Tallinn</span><b>~200 km</b></li>
 </ul>
 <p class="small" style="margin-top:10px">Kaugused linnulennult. Kaart on lihtsustatud.</p>
+<div class="nav-btns">
+<a class="nb waze" href="https://waze.com/ul?ll=58.067,26.967&amp;navigate=yes">Juhata Waze'iga</a>
+<a class="nb gm" href="https://www.google.com/maps/dir/?api=1&amp;destination=58.067,26.967">Google Maps</a>
+</div>
 </div>
 </div></section>
 
