@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarna Kogukond MTÜ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday, warm village pride; calm and neighbourly
+   IDEA   a Põlvamaa river-valley postcard: Ahja (Aarna) jõgi, its old watermill and forest
+   PICTURE layered valley scene: wooded hills, a winding river, the water mill with turning wheel
+   COLOUR  deep forest green ground, river blue support, warm mill-wood ochre accent, white body
+   TYPE    Bitter (sturdy, signpost-like) + Source Sans 3
+   LAYOUT  full-bleed scene with title in the sky; below, bands for facts, history, nature, news, contacts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#14231a,#e6efe8);--soft:light-dark(#4a5d50,#a9bcae);--green:#1d4a32;--green2:light-dark(#e8f1eb,#16271d);--river:light-dark(#2f6f9f,#6fb2e0);--wood:#d99a2b;--line:light-dark(#d6e2d9,#2a3d31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--river)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.small{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:Bitter,serif;font-size:20px;margin-right:auto}
+nav a{color:#e7f2ea;text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--wood)}
+@media(max-width:600px){nav b{width:100%}nav .wrap{gap:2px 16px}}
+</style>
+
+<nav><div class="wrap">
+<b>Aarna küla</b>
+<a href="index.html">Avaleht</a><a href="ajalugu.html">Ajalugu</a><a href="taristu.html">Kriisiinfo</a>
+</div></nav>
+
+<style>
+.top{background:var(--green);color:#f1f7f2}
+.top h1{font-size:clamp(40px,6vw,64px);color:#fff}
+.back{color:#f0c46a;font-weight:600;text-decoration:none;display:inline-block;margin-bottom:18px;min-height:32px}
+.back:hover{text-decoration:underline}
+.soon{min-height:40vh;display:grid;place-items:center;text-align:center}
+.soon p{font-family:Bitter,serif;font-weight:700;font-size:clamp(26px,3.4vw,38px);margin:0 auto;color:var(--soft)}
+</style>
+<header class="band top"><div class="wrap">
+<a class="back" href="index.html">← Tagasi avalehele</a>
+<h1>Aarna Kogukond MTÜ</h1>
+</div></header>
+
+<main class="band soon"><p>Leht veel valmib</p></main>
+
+<style>
+footer{background:#10251a;color:#cfe0d4;padding:28px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<footer><div class="wrap">
+<span>© Aarna küla, Põlva vald</span>
+<span>Andmed: Vikipeedia, Eesti kohanimeraamat, RMK, Põlva vald</span>
+</div></footer>
+
+</body>
+</html>

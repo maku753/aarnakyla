@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarna kriisiinfo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday, warm village pride; calm and neighbourly
+   IDEA   a Põlvamaa river-valley postcard: Ahja (Aarna) jõgi, its old watermill and forest
+   PICTURE layered valley scene: wooded hills, a winding river, the water mill with turning wheel
+   COLOUR  deep forest green ground, river blue support, warm mill-wood ochre accent, white body
+   TYPE    Bitter (sturdy, signpost-like) + Source Sans 3
+   LAYOUT  full-bleed scene with title in the sky; below, bands for facts, history, nature, news, contacts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#14231a,#e6efe8);--soft:light-dark(#4a5d50,#a9bcae);--green:#1d4a32;--green2:light-dark(#e8f1eb,#16271d);--river:light-dark(#2f6f9f,#6fb2e0);--wood:#d99a2b;--line:light-dark(#d6e2d9,#2a3d31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--river)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.small{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:Bitter,serif;font-size:20px;margin-right:auto}
+nav a{color:#e7f2ea;text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--wood)}
+@media(max-width:600px){nav b{width:100%}nav .wrap{gap:2px 16px}}
+</style>
+
+<nav><div class="wrap">
+<b>Aarna küla</b>
+<a href="index.html">Avaleht</a><a href="kogukond.html">Aarna Kogukond MTÜ</a><a href="#numbrid">Numbrid</a><a href="#vesi">Vesi</a><a href="#varjumine">Varjumine</a>
+</div></nav>
+
+<style>
+.top{background:var(--green);color:#f1f7f2}
+.top h1{font-size:clamp(38px,5.5vw,60px);color:#fff;margin-bottom:12px}
+.top p{color:#dce9df;font-size:clamp(17px,1.8vw,19px)}
+.back{color:#f0c46a;font-weight:600;text-decoration:none;display:inline-block;margin-bottom:18px;min-height:32px}
+.back:hover{text-decoration:underline}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:14px;margin-top:26px}
+.num{background:#fff;color:#14231a;border-radius:12px;padding:16px 18px}
+.num b{display:block;font-family:Bitter,serif;font-size:clamp(30px,3.6vw,42px);line-height:1.05;white-space:nowrap}
+.num span{font-size:15px;color:#4a5d50}
+.num.sos{background:#c62828;color:#fff}
+.num.sos span{color:#ffe3e0}
+.num a{color:inherit;text-decoration:none}
+</style>
+<header class="band top" id="numbrid"><div class="wrap">
+<a class="back" href="index.html">← Tagasi avalehele</a>
+<h1>Kriisiinfo</h1>
+<p>Kuhu helistada, kust saada vett ja kus varjuda. Infot täiendatakse jooksvalt.</p>
+<div class="nums">
+<div class="num sos"><a href="tel:112"><b>112</b></a><span>Häirekeskus: pääste, kiirabi, politsei</span></div>
+<div class="num"><a href="tel:1247"><b>1247</b></a><span>Riigiinfo telefon kriisi ajal</span></div>
+<div class="num"><a href="tel:+3727999470"><b>799 9470</b></a><span>Põlva Vallavalitsus</span></div>
+<div class="num"><a href="tel:+37253477135"><b>5347 7135</b></a><span>Külavanem Janek Lõhmus</span></div>
+</div>
+</div></header>
+
+<style>
+.sec{padding-block:clamp(32px,4.5vw,60px)}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec>.wrap>p{font-size:17px}
+.pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:16px;margin:20px 0}
+.pt{border:1px solid var(--line);border-radius:12px;padding:18px 20px;position:relative}
+.pt h3{margin-bottom:6px}
+.pt p{margin:0;color:var(--soft);font-size:16px}
+.pt .cap{font-family:Bitter,serif;font-weight:800;font-size:30px;line-height:1;color:var(--river);margin-bottom:8px;display:block}
+.tag{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;padding:3px 10px;border-radius:999px}
+.ok{background:#dff3e3;color:#1d4a32}
+.no{background:#fdecea;color:#8a1f1f}
+.tip{background:var(--green2);border-radius:12px;padding:16px 20px;max-width:760px}
+.tip p{margin:0}
+</style>
+<section class="band sec" id="vesi"><div class="wrap">
+<h2>Vesi kriisi ajal</h2>
+<p>Küla joogivesi tuleb Aarna pargi puurkaevust (AS Põlva Vesi). Elektrikatkestuse ajal võib veevarustus katkeda, seega hoia kodus joogivee varu.</p>
+<h3 style="margin-top:22px">Päästevee võtukohad</h3>
+<div class="pts">
+<div class="pt"><span class="cap">50 m³</span><h3>Suurfarmi taga</h3><p>Mahuti</p><span class="tag ok">Kasutatav aasta ringi</span></div>
+<div class="pt"><span class="cap">50 m³</span><h3>Kortermajade juures</h3><p>Mahuti põllul</p><span class="tag no">Talvel ei pruugi kasutada saada</span></div>
+<div class="pt"><span class="cap">200 m³</span><h3>Farmi territooriumil</h3><p>Tiik külakeskuse kirdeosas</p><span class="tag no">Võib talvel külmuda</span></div>
+</div>
+<div class="tip"><p><b>Hoia kodus varu vähemalt nädalaks:</b> joogivesi, toit, ravimid, taskulamp, patareidega raadio ja laetud akupank.</p></div>
+</div></section>
+
+<section class="band sec" id="varjumine"><div class="wrap">
+<h2>Varjumine</h2>
+<p>Kui oled ohu ajal kodus või tööl, jää paigale ja otsi akendeta ruum või kelder. Avalikud varjumiskohad on ainult Põlva linnas ja mõeldud eelkõige neile, kes on ohu ajal nende lähedal.</p>
+<div class="pts">
+<div class="pt"><h3>Põlva Roosi kool</h3><p>Lina 12, Põlva</p></div>
+<div class="pt"><h3>Põlva lasketiir</h3><p>Metsa 7, Põlva</p></div>
+<div class="pt"><h3>Info kriisi ajal</h3><p>Mobiilirakendus „Ole valmis!“, <a href="https://www.kriis.ee">kriis.ee</a> ja <a href="https://polva.ee/turvalisus-ja-kriisiolukord/kriisiabi-ja-varjumine/">Põlva valla kriisileht</a> (sealt leiad ka kerksuskeskused)</p></div>
+</div>
+</div></section>
+
+
+
+<style>
+footer{background:#10251a;color:#cfe0d4;padding:28px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<footer><div class="wrap">
+<span>© Aarna küla, Põlva vald</span>
+<span>Andmed: Vikipeedia, Eesti kohanimeraamat, RMK, Põlva vald</span>
+</div></footer>
+
+</body>
+</html>

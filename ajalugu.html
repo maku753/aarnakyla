@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarna küla ajalugu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday, warm village pride; calm and neighbourly
+   IDEA   a Põlvamaa river-valley postcard: Ahja (Aarna) jõgi, its old watermill and forest
+   PICTURE layered valley scene: wooded hills, a winding river, the water mill with turning wheel
+   COLOUR  deep forest green ground, river blue support, warm mill-wood ochre accent, white body
+   TYPE    Bitter (sturdy, signpost-like) + Source Sans 3
+   LAYOUT  full-bleed scene with title in the sky; below, bands for facts, history, nature, news, contacts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#14231a,#e6efe8);--soft:light-dark(#4a5d50,#a9bcae);--green:#1d4a32;--green2:light-dark(#e8f1eb,#16271d);--river:light-dark(#2f6f9f,#6fb2e0);--wood:#d99a2b;--line:light-dark(#d6e2d9,#2a3d31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--river)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.small{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:Bitter,serif;font-size:20px;margin-right:auto}
+nav a{color:#e7f2ea;text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--wood)}
+@media(max-width:600px){nav b{width:100%}nav .wrap{gap:2px 16px}}
+</style>
+<nav><div class="wrap">
+<b>Aarna küla</b>
+<a href="index.html">Avaleht</a><a href="kogukond.html">Aarna Kogukond MTÜ</a><a href="#nimi">Nimi</a><a href="#mois">Kiuma mõis</a><a href="#veski">Veski</a><a href="#kyla">Küla kujunemine</a><a href="#tana">Tänapäev</a>
+</div></nav>
+
+<style>
+.top{background:var(--green);color:#f1f7f2}
+.top h1{font-size:clamp(40px,6vw,64px);color:#fff;margin-bottom:14px}
+.top p{font-size:clamp(17px,1.8vw,19px);color:#dce9df}
+.back{color:#f0c46a;font-weight:600;text-decoration:none;display:inline-block;margin-bottom:18px;min-height:32px}
+.back:hover{text-decoration:underline}
+.eras{display:flex;height:46px;border-radius:8px;overflow:hidden;margin-top:26px;border:1px solid rgba(255,255,255,.25)}
+.eras div{height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-size:15px;color:#dce9df}
+.leg span{display:inline-flex;align-items:center;gap:8px}
+.leg i{width:14px;height:14px;border-radius:3px;display:inline-block}
+.axis{display:flex;justify-content:space-between;font-size:14px;color:#cfe0d4;margin-top:6px}
+</style>
+<header class="band top"><div class="wrap">
+<a class="back" href="index.html">← Tagasi avalehele</a>
+<h1>Aarna küla ajalugu</h1>
+<p>Vesiveskist alguse saanud nimi, Kiuma mõis ja sajandite jooksul kokku kasvanud külad.</p>
+<div class="eras" id="eras" aria-hidden="true"></div>
+<div class="axis"><span>1495</span><span>2026</span></div>
+<div class="leg" id="leg"></div>
+</div></header>
+
+<style>
+.ch{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:clamp(18px,4vw,56px);border-top:1px solid var(--line);padding-top:28px;margin-top:28px}
+.ch:first-child{border:0;margin-top:0;padding-top:0}
+.ch h2{font-size:clamp(26px,3vw,34px)}
+.yr{font-family:Bitter,serif;font-weight:800;color:var(--wood);font-size:clamp(30px,3.6vw,44px);line-height:1;white-space:nowrap;margin-top:10px}
+@media(max-width:700px){.ch{grid-template-columns:minmax(0,1fr);gap:6px}}
+.tl{list-style:none;margin:6px 0 16px;padding:0}
+.tl li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+.tl b{font-family:Bitter,serif;white-space:nowrap}
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px;padding:0;list-style:none}
+.parts li{background:var(--green2);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:600;font-size:15px}
+</style>
+<main class="band"><div class="wrap">
+
+<section class="ch" id="nimi">
+<div><h2>Nime päritolu</h2><div class="yr">1627</div></div>
+<div>
+<p>Aarna on algselt olnud <b>veski nimi</b>. Ahja jõel asunud veski andis hiljem nime kogu külale.</p>
+<p>Vanimad kirjapanekud on revisjonidest. 1627. aastal on kirjas mölder <i>Arendt der Moeller</i>. 1638. aasta revisjonis on nimetatud talupoeg <i>Ahrna Jacob</i>, kes pidas ka veskit. Samas revisjonis on veski kirjas nimega <i>Tuwi Kywi</i>, mõisaomanike Taube'ide järgi.</p>
+<p>Keeleteadlaste arvates võib nimi pärineda germaani eesnimest Arendt (Arndt), mille lühike kuju Arn või Orn võis saada talupoja lisanimeks. Teise oletuse järgi tuleneb nimi Vana Testamendi nimest Aaron. Hiljem on veski kirjas kui <i>Orna</i> (1798) ja <i>Arna</i> (1839).</p>
+<ul class="tl">
+<li><b>1627</b><span>Arendt der Moeller, mölder</span></li>
+<li><b>1638</b><span>Ahrna Jacob ja veski Tuwi Kywi</span></li>
+<li><b>1798</b><span>Orna veski</span></li>
+<li><b>1839</b><span>Arna veski</span></li>
+</ul>
+</div>
+</section>
+
+<section class="ch" id="mois">
+<div><h2>Kiuma mõis</h2><div class="yr">1495</div></div>
+<div>
+<p>Kiuma mõis (saksa keeles <i>Kioma</i>) oli rüütlimõis Põlva kihelkonnas Võrumaal. Esimest korda on mõisa mainitud 1495. aastal.</p>
+<p>16. sajandil kuulus mõis aadlisuguvõsadele (allikates on nimetatud Kruse ja Taube suguvõsa), 19. sajandil Nolckenitele. <b>Endise Kiuma mõisa süda asub tänases Aarna külas.</b> Seetõttu kutsutakse küla rahvasuus ka Kiuma mõisaks.</p>
+</div>
+</section>
+
+<section class="ch" id="veski">
+<div><h2>Aarna veski</h2><div class="yr">1962</div></div>
+<div>
+<p>Aarna veski oli mõisaveski Ahja jõel. Lisaks jahuveskile on seal töötanud ka saeveski ning 1930. aastatel soetati kruubimasin. Eluhoone ja veski vahel oli metallitöökoda. Möldritest on teada Mihkel Lehmus.</p>
+<p>Pärast 1919. aasta maareformi eraldati riigistatud Kiuma mõisa maadest Aarna vesiveski maakoht. Veski töö lõppes 1962. aastal, kui suurvesi viis paisu minema ja seda enam ei taastatud. Tänaseks on veskist alles vundament.</p>
+</div>
+</section>
+
+<section class="ch" id="kyla">
+<div><h2>Küla kujunemine</h2><div class="yr">1977</div></div>
+<div>
+<p>Tänane Aarna on mitme väiksema paiga kokkukasv. Veski ümbruse kõrval kuuluvad küla alla:</p>
+<ul class="parts"><li>Hatiku</li><li>Kiumamõisa</li><li>Piirimäe asundustalud</li><li>Trohvõ</li><li>Mõtsanuka (Metsanurga)</li></ul>
+<p>Kuni 1977. aastani kandis kogu see paik nime <b>Kiuma-Aarna</b>. 1977. aastal liideti Aarnaga Mõtsanuka küla, mis oli algselt seotud Mammastega. Eesti Vabariigi ajal kuulus küla Võrumaa Kiuma (Kioma) valda.</p>
+</div>
+</section>
+
+<section class="ch" id="tana">
+<div><h2>Tänapäev</h2><div class="yr">2026</div></div>
+<div>
+<p>2017. aasta haldusreformiga sai Aarnast ühinenud Põlva valla küla. Küla pindala on 24,25 km² ja seal elas 31.12.2025 seisuga 226 inimest.</p>
+<ul class="tl">
+<li><b>2017</b><span>Haldusreform, küla kuulub uude Põlva valda</span></li>
+<li><b>2026</b><span>12. novembrist on külavanem Janek Lõhmus</span></li>
+<li><b>2026</b><span>4. detsembril asutati Aarna Kogukond MTÜ</span></li>
+</ul>
+</div>
+</section>
+
+<p class="small" style="margin-top:36px">Allikad: Eesti kohanimeraamat (EKI), Vikipeedia artikkel „Kiuma mõis“, Weskiwiki, Rahvusarhiivi kaardid, Põlva vald. Kui tead küla ajaloost rohkem, anna külavanemale teada.</p>
+</div></main>
+
+<style>
+footer{background:#10251a;color:#cfe0d4;padding:28px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<footer><div class="wrap">
+<span>© Aarna küla, Põlva vald</span>
+<span>Andmed: Vikipeedia, Eesti kohanimeraamat, RMK, Põlva vald</span>
+</div></footer>
+
+<script>
+{
+const E=[["Mõisaaeg",1495,1919,"#d99a2b"],["Eesti Vabariik",1919,1940,"#7fb28a"],["Nõukogude aeg",1940,1991,"#5a7f9a"],["Taasiseseisvunud Eesti",1991,2026,"#e8f1eb"]];
+const T=2026-1495;
+document.getElementById('eras').innerHTML=E.map(e=>`<div style="width:${((e[2]-e[1])/T*100).toFixed(2)}%;background:${e[3]}" title="${e[0]}"></div>`).join('');
+document.getElementById('leg').innerHTML=E.map(e=>`<span><i style="background:${e[3]}"></i>${e[0]} ${e[1]}–${e[2]===2026?'':e[2]}</span>`).join('');
+}
+</script>
+</body>
+</html>
